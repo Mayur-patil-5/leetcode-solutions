@@ -1,6 +1,6 @@
 # LeetCode Solutions
 
-Total Solved: 159
+Total Solved: 160
 
 ## Easy
 
@@ -31,6 +31,7 @@ Total Solved: 159
 - Missing Number ([Java](Easy/0268_Missing_Number.java))
 - First Bad Version ([Java](Easy/0278_First_Bad_Version.java))
 - Move Zeroes ([Java](Easy/0283_Move_Zeroes.java))
+- Intersection of Two Arrays ([Java](Easy/0349_Intersection_of_Two_Arrays.java))
 - First Unique Character in a String ([Java](Easy/0387_First_Unique_Character_in_a_String.java))
 - Third Maximum Number ([Java](Easy/0414_Third_Maximum_Number.java))
 - Number of Segments in a String ([Java](Easy/0434_Number_of_Segments_in_a_String.java))
@@ -174,7 +175,7 @@ Total Solved: 159
 
 | Difficulty | Count |
 |------------|--------|
-| Easy | 87 |
+| Easy | 88 |
 | Medium | 68 |
 | Hard | 4 |
 
