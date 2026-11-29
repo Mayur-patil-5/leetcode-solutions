@@ -2065,5 +2065,18 @@
     "submissionId": "2126432916",
     "timestamp": "1788198301",
     "path": "Medium/0178_Rank_Scores.sql"
+  },
+  {
+    "problemId": "349",
+    "problemTitle": "Intersection of Two Arrays",
+    "problemSlug": "intersection-of-two-arrays",
+    "difficulty": "Easy",
+    "language": "Java",
+    "extension": "java",
+    "runtime": "3 ms",
+    "memory": "44.4 MB",
+    "submissionId": "2205962713",
+    "timestamp": "1795973259",
+    "path": "Easy/0349_Intersection_of_Two_Arrays.java"
   }
 ]
