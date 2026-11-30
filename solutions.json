@@ -1462,10 +1462,10 @@
     "difficulty": "Medium",
     "language": "Java",
     "extension": "java",
-    "runtime": "7 ms",
-    "memory": "273.3 MB",
-    "submissionId": "2164514626",
-    "timestamp": "1791306802",
+    "runtime": "5 ms",
+    "memory": "268 MB",
+    "submissionId": "2206288012",
+    "timestamp": "1796024056",
     "path": "Medium/0189_Rotate_Array.java"
   },
   {
