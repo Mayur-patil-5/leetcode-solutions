@@ -6,7 +6,7 @@
  * Runtime: 3 ms
  * Memory: 52.6 MB
  * Synced From: LeetCode
- * Date: 2026-11-28
+ * Date: 2026-11-30
  */
 
 class Solution {
