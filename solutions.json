@@ -2067,6 +2067,19 @@
     "path": "Easy/0349_Intersection_of_Two_Arrays.java"
   },
   {
+    "problemId": "4264",
+    "problemTitle": "First Matching Character From Both Ends",
+    "problemSlug": "first-matching-character-from-both-ends",
+    "difficulty": "Easy",
+    "language": "Java",
+    "extension": "java",
+    "runtime": "1 ms",
+    "memory": "43.2 MB",
+    "submissionId": "2209015239",
+    "timestamp": "1796355122",
+    "path": "Easy/4264_First_Matching_Character_From_Both_Ends.java"
+  },
+  {
     "problemId": "178",
     "problemTitle": "Rank Scores",
     "problemSlug": "rank-scores",
@@ -2080,16 +2093,16 @@
     "path": "Medium/0178_Rank_Scores.sql"
   },
   {
-    "problemId": "4264",
-    "problemTitle": "First Matching Character From Both Ends",
-    "problemSlug": "first-matching-character-from-both-ends",
-    "difficulty": "Easy",
+    "problemId": "33",
+    "problemTitle": "Search in Rotated Sorted Array",
+    "problemSlug": "search-in-rotated-sorted-array",
+    "difficulty": "Medium",
     "language": "Java",
     "extension": "java",
-    "runtime": "1 ms",
-    "memory": "43.2 MB",
-    "submissionId": "2209015239",
-    "timestamp": "1796355122",
-    "path": "Easy/4264_First_Matching_Character_From_Both_Ends.java"
+    "runtime": "N/A",
+    "memory": "N/A",
+    "submissionId": "2209251222",
+    "timestamp": "1796378286",
+    "path": "Medium/0033_Search_in_Rotated_Sorted_Array.java"
   }
 ]
