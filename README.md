@@ -1,6 +1,6 @@
 # LeetCode Solutions
 
-Total Solved: 160
+Total Solved: 161
 
 ## Easy
 
@@ -91,6 +91,7 @@ Total Solved: 160
 - Minimum Moves to Equal Array Elements III ([Java](Easy/4116_Minimum_Moves_to_Equal_Array_Elements_III.java))
 - Count Commas in Range ([Java](Easy/4245_Count_Commas_in_Range.java))
 - Construct Uniform Parity Array I ([Java](Easy/4256_Construct_Uniform_Parity_Array_I.java))
+- First Matching Character From Both Ends ([Java](Easy/4264_First_Matching_Character_From_Both_Ends.java))
 - Smallest Stable Index I ([Java](Easy/4284_Smallest_Stable_Index_I.java))
 
 ## Medium
@@ -175,7 +176,7 @@ Total Solved: 160
 
 | Difficulty | Count |
 |------------|--------|
-| Easy | 88 |
+| Easy | 89 |
 | Medium | 68 |
 | Hard | 4 |
 
