@@ -2078,5 +2078,18 @@
     "submissionId": "2126432916",
     "timestamp": "1788198301",
     "path": "Medium/0178_Rank_Scores.sql"
+  },
+  {
+    "problemId": "4264",
+    "problemTitle": "First Matching Character From Both Ends",
+    "problemSlug": "first-matching-character-from-both-ends",
+    "difficulty": "Easy",
+    "language": "Java",
+    "extension": "java",
+    "runtime": "1 ms",
+    "memory": "43.2 MB",
+    "submissionId": "2209015239",
+    "timestamp": "1796355122",
+    "path": "Easy/4264_First_Matching_Character_From_Both_Ends.java"
   }
 ]
