@@ -1,6 +1,6 @@
 # LeetCode Solutions
 
-Total Solved: 161
+Total Solved: 162
 
 ## Easy
 
@@ -99,6 +99,7 @@ Total Solved: 161
 - Longest Substring Without Repeating Characters ([Java](Medium/0003_Longest_Substring_Without_Repeating_Characters.java))
 - Reverse Integer ([Java](Medium/0007_Reverse_Integer.java))
 - 3Sum ([Java](Medium/0015_3Sum.java))
+- Search in Rotated Sorted Array ([Java](Medium/0033_Search_in_Rotated_Sorted_Array.java))
 - Find First and Last Position of Element in Sorted Array ([Java](Medium/0034_Find_First_and_Last_Position_of_Element_in_Sorted_Array.java))
 - Combination Sum ([Java](Medium/0039_Combination_Sum.java))
 - Pow(x, n) ([Java](Medium/0050_Powx_n.java))
@@ -177,7 +178,7 @@ Total Solved: 161
 | Difficulty | Count |
 |------------|--------|
 | Easy | 89 |
-| Medium | 68 |
+| Medium | 69 |
 | Hard | 4 |
 
 ---
