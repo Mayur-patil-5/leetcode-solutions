@@ -2104,5 +2104,18 @@
     "submissionId": "2126432916",
     "timestamp": "1788198301",
     "path": "Medium/0178_Rank_Scores.sql"
+  },
+  {
+    "problemId": "2480",
+    "problemTitle": "Find Subarrays With Equal Sum",
+    "problemSlug": "find-subarrays-with-equal-sum",
+    "difficulty": "Easy",
+    "language": "Java",
+    "extension": "java",
+    "runtime": "1 ms",
+    "memory": "42.9 MB",
+    "submissionId": "2210237585",
+    "timestamp": "1796491678",
+    "path": "Easy/2480_Find_Subarrays_With_Equal_Sum.java"
   }
 ]
