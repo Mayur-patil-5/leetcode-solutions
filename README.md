@@ -1,6 +1,6 @@
 # LeetCode Solutions
 
-Total Solved: 162
+Total Solved: 163
 
 ## Easy
 
@@ -60,6 +60,7 @@ Total Solved: 162
 - Time Needed to Buy Tickets ([Java](Easy/2195_Time_Needed_to_Buy_Tickets.java))
 - Find Target Indices After Sorting Array ([Java](Easy/2210_Find_Target_Indices_After_Sorting_Array.java))
 - Count Elements With Strictly Smaller and Greater Elements  ([Java](Easy/2269_Count_Elements_With_Strictly_Smaller_and_Greater_Elements_.java))
+- Find Subarrays With Equal Sum ([Java](Easy/2480_Find_Subarrays_With_Equal_Sum.java))
 - Count Days Spent Together ([Java](Easy/2496_Count_Days_Spent_Together.java))
 - Remove Letter To Equalize Frequency ([Java](Easy/2532_Remove_Letter_To_Equalize_Frequency.java))
 - Alternating Digit Sum ([Java](Easy/2630_Alternating_Digit_Sum.java))
@@ -177,7 +178,7 @@ Total Solved: 162
 
 | Difficulty | Count |
 |------------|--------|
-| Easy | 89 |
+| Easy | 90 |
 | Medium | 69 |
 | Hard | 4 |
 
