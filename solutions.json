@@ -2093,6 +2093,19 @@
     "path": "Medium/0033_Search_in_Rotated_Sorted_Array.java"
   },
   {
+    "problemId": "2480",
+    "problemTitle": "Find Subarrays With Equal Sum",
+    "problemSlug": "find-subarrays-with-equal-sum",
+    "difficulty": "Easy",
+    "language": "Java",
+    "extension": "java",
+    "runtime": "1 ms",
+    "memory": "42.9 MB",
+    "submissionId": "2210237585",
+    "timestamp": "1796491678",
+    "path": "Easy/2480_Find_Subarrays_With_Equal_Sum.java"
+  },
+  {
     "problemId": "178",
     "problemTitle": "Rank Scores",
     "problemSlug": "rank-scores",
@@ -2106,16 +2119,16 @@
     "path": "Medium/0178_Rank_Scores.sql"
   },
   {
-    "problemId": "2480",
-    "problemTitle": "Find Subarrays With Equal Sum",
-    "problemSlug": "find-subarrays-with-equal-sum",
-    "difficulty": "Easy",
+    "problemId": "2191",
+    "problemTitle": "Minimum Number of Food Buckets to Feed the Hamsters",
+    "problemSlug": "minimum-number-of-food-buckets-to-feed-the-hamsters",
+    "difficulty": "Medium",
     "language": "Java",
     "extension": "java",
-    "runtime": "1 ms",
-    "memory": "42.9 MB",
-    "submissionId": "2210237585",
-    "timestamp": "1796491678",
-    "path": "Easy/2480_Find_Subarrays_With_Equal_Sum.java"
+    "runtime": "5 ms",
+    "memory": "46 MB",
+    "submissionId": "2211331106",
+    "timestamp": "1796631770",
+    "path": "Medium/2191_Minimum_Number_of_Food_Buckets_to_Feed_the_Hamsters.java"
   }
 ]
