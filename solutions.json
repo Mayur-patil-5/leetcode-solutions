@@ -2106,6 +2106,19 @@
     "path": "Easy/2480_Find_Subarrays_With_Equal_Sum.java"
   },
   {
+    "problemId": "2191",
+    "problemTitle": "Minimum Number of Food Buckets to Feed the Hamsters",
+    "problemSlug": "minimum-number-of-food-buckets-to-feed-the-hamsters",
+    "difficulty": "Medium",
+    "language": "Java",
+    "extension": "java",
+    "runtime": "5 ms",
+    "memory": "46 MB",
+    "submissionId": "2211331106",
+    "timestamp": "1796631770",
+    "path": "Medium/2191_Minimum_Number_of_Food_Buckets_to_Feed_the_Hamsters.java"
+  },
+  {
     "problemId": "178",
     "problemTitle": "Rank Scores",
     "problemSlug": "rank-scores",
@@ -2119,16 +2132,16 @@
     "path": "Medium/0178_Rank_Scores.sql"
   },
   {
-    "problemId": "2191",
-    "problemTitle": "Minimum Number of Food Buckets to Feed the Hamsters",
-    "problemSlug": "minimum-number-of-food-buckets-to-feed-the-hamsters",
-    "difficulty": "Medium",
-    "language": "Java",
-    "extension": "java",
-    "runtime": "5 ms",
-    "memory": "46 MB",
-    "submissionId": "2211331106",
-    "timestamp": "1796631770",
-    "path": "Medium/2191_Minimum_Number_of_Food_Buckets_to_Feed_the_Hamsters.java"
+    "problemId": "1811",
+    "problemTitle": "Fix Names in a Table",
+    "problemSlug": "fix-names-in-a-table",
+    "difficulty": "Easy",
+    "language": "MySQL",
+    "extension": "sql",
+    "runtime": "1304 ms",
+    "memory": "0B",
+    "submissionId": "2214610642",
+    "timestamp": "1796980797",
+    "path": "Easy/1811_Fix_Names_in_a_Table.sql"
   }
 ]
