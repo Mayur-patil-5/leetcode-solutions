@@ -1,6 +1,6 @@
 # LeetCode Solutions
 
-Total Solved: 164
+Total Solved: 165
 
 ## Easy
 
@@ -54,6 +54,7 @@ Total Solved: 164
 - Number of Good Pairs ([Java](Easy/1635_Number_of_Good_Pairs.java))
 - Shuffle String ([Java](Easy/1651_Shuffle_String.java))
 - Maximum Nesting Depth of the Parentheses ([Java](Easy/1737_Maximum_Nesting_Depth_of_the_Parentheses.java))
+- Fix Names in a Table ([MySQL](Easy/1811_Fix_Names_in_a_Table.sql))
 - Check if Array Is Sorted and Rotated ([Java](Easy/1878_Check_if_Array_Is_Sorted_and_Rotated.java))
 - Largest Odd Number in String ([Java](Easy/2032_Largest_Odd_Number_in_String.java))
 - Check if All Characters Have Equal Number of Occurrences ([Java](Easy/2053_Check_if_All_Characters_Have_Equal_Number_of_Occurrences.java))
@@ -179,7 +180,7 @@ Total Solved: 164
 
 | Difficulty | Count |
 |------------|--------|
-| Easy | 90 |
+| Easy | 91 |
 | Medium | 70 |
 | Hard | 4 |
 
