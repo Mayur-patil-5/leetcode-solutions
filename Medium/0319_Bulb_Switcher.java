@@ -4,7 +4,7 @@
  * Difficulty: Medium
  * Language: Java
  * Runtime: 0 ms
- * Memory: 42 MB
+ * Memory: 41.5 MB
  * Synced From: LeetCode
  * Date: 2026-12-24
  */
