@@ -1,6 +1,6 @@
 # LeetCode Solutions
 
-Total Solved: 165
+Total Solved: 166
 
 ## Easy
 
@@ -94,6 +94,7 @@ Total Solved: 165
 - Count Commas in Range ([Java](Easy/4245_Count_Commas_in_Range.java))
 - Construct Uniform Parity Array I ([Java](Easy/4256_Construct_Uniform_Parity_Array_I.java))
 - First Matching Character From Both Ends ([Java](Easy/4264_First_Matching_Character_From_Both_Ends.java))
+- Traffic Signal Color ([Java](Easy/4275_Traffic_Signal_Color.java))
 - Smallest Stable Index I ([Java](Easy/4284_Smallest_Stable_Index_I.java))
 
 ## Medium
@@ -180,7 +181,7 @@ Total Solved: 165
 
 | Difficulty | Count |
 |------------|--------|
-| Easy | 91 |
+| Easy | 92 |
 | Medium | 70 |
 | Hard | 4 |
 
