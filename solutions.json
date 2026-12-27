@@ -2143,5 +2143,18 @@
     "submissionId": "2214610642",
     "timestamp": "1796980797",
     "path": "Easy/1811_Fix_Names_in_a_Table.sql"
+  },
+  {
+    "problemId": "4275",
+    "problemTitle": "Traffic Signal Color",
+    "problemSlug": "traffic-signal-color",
+    "difficulty": "Easy",
+    "language": "Java",
+    "extension": "java",
+    "runtime": "2 ms",
+    "memory": "42.8 MB",
+    "submissionId": "2225664459",
+    "timestamp": "1798347920",
+    "path": "Easy/4275_Traffic_Signal_Color.java"
   }
 ]
