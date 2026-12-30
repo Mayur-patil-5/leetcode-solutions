@@ -2119,6 +2119,19 @@
     "path": "Medium/2191_Minimum_Number_of_Food_Buckets_to_Feed_the_Hamsters.java"
   },
   {
+    "problemId": "4275",
+    "problemTitle": "Traffic Signal Color",
+    "problemSlug": "traffic-signal-color",
+    "difficulty": "Easy",
+    "language": "Java",
+    "extension": "java",
+    "runtime": "2 ms",
+    "memory": "42.8 MB",
+    "submissionId": "2225664459",
+    "timestamp": "1798347920",
+    "path": "Easy/4275_Traffic_Signal_Color.java"
+  },
+  {
     "problemId": "178",
     "problemTitle": "Rank Scores",
     "problemSlug": "rank-scores",
@@ -2145,16 +2158,16 @@
     "path": "Easy/1811_Fix_Names_in_a_Table.sql"
   },
   {
-    "problemId": "4275",
-    "problemTitle": "Traffic Signal Color",
-    "problemSlug": "traffic-signal-color",
+    "problemId": "2163",
+    "problemTitle": "Kth Distinct String in an Array",
+    "problemSlug": "kth-distinct-string-in-an-array",
     "difficulty": "Easy",
     "language": "Java",
     "extension": "java",
-    "runtime": "2 ms",
-    "memory": "42.8 MB",
-    "submissionId": "2225664459",
-    "timestamp": "1798347920",
-    "path": "Easy/4275_Traffic_Signal_Color.java"
+    "runtime": "6 ms",
+    "memory": "46.1 MB",
+    "submissionId": "2228287021",
+    "timestamp": "1798646543",
+    "path": "Easy/2163_Kth_Distinct_String_in_an_Array.java"
   }
 ]
