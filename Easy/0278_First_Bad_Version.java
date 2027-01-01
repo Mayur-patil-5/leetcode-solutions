@@ -6,7 +6,7 @@
  * Runtime: 13 ms
  * Memory: 42.1 MB
  * Synced From: LeetCode
- * Date: 2026-08-23
+ * Date: 2027-01-01
  */
 
 /* The isBadVersion API is defined in the parent class VersionControl.
