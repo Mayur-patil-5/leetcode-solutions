@@ -1,6 +1,6 @@
 # LeetCode Solutions
 
-Total Solved: 167
+Total Solved: 168
 
 ## Easy
 
@@ -56,6 +56,7 @@ Total Solved: 167
 - Maximum Nesting Depth of the Parentheses ([Java](Easy/1737_Maximum_Nesting_Depth_of_the_Parentheses.java))
 - Fix Names in a Table ([MySQL](Easy/1811_Fix_Names_in_a_Table.sql))
 - Check if Array Is Sorted and Rotated ([Java](Easy/1878_Check_if_Array_Is_Sorted_and_Rotated.java))
+- Second Largest Digit in a String ([Java](Easy/1904_Second_Largest_Digit_in_a_String.java))
 - Largest Odd Number in String ([Java](Easy/2032_Largest_Odd_Number_in_String.java))
 - Check if All Characters Have Equal Number of Occurrences ([Java](Easy/2053_Check_if_All_Characters_Have_Equal_Number_of_Occurrences.java))
 - Kth Distinct String in an Array ([Java](Easy/2163_Kth_Distinct_String_in_an_Array.java))
@@ -182,7 +183,7 @@ Total Solved: 167
 
 | Difficulty | Count |
 |------------|--------|
-| Easy | 93 |
+| Easy | 94 |
 | Medium | 70 |
 | Hard | 4 |
 
