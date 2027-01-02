@@ -3,8 +3,8 @@
  * Problem ID: 1904
  * Difficulty: Easy
  * Language: Java
- * Runtime: 3 ms
- * Memory: 43.1 MB
+ * Runtime: 2 ms
+ * Memory: 43.3 MB
  * Synced From: LeetCode
  * Date: 2027-01-02
  */
