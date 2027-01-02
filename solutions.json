@@ -2177,10 +2177,10 @@
     "difficulty": "Easy",
     "language": "Java",
     "extension": "java",
-    "runtime": "3 ms",
-    "memory": "43.1 MB",
-    "submissionId": "2229899683",
-    "timestamp": "1798862409",
+    "runtime": "2 ms",
+    "memory": "43.3 MB",
+    "submissionId": "2230300551",
+    "timestamp": "1798899243",
     "path": "Easy/1904_Second_Largest_Digit_in_a_String.java"
   }
 ]
