@@ -2169,5 +2169,18 @@
     "submissionId": "2214610642",
     "timestamp": "1796980797",
     "path": "Easy/1811_Fix_Names_in_a_Table.sql"
+  },
+  {
+    "problemId": "1904",
+    "problemTitle": "Second Largest Digit in a String",
+    "problemSlug": "second-largest-digit-in-a-string",
+    "difficulty": "Easy",
+    "language": "Java",
+    "extension": "java",
+    "runtime": "3 ms",
+    "memory": "43.1 MB",
+    "submissionId": "2229899683",
+    "timestamp": "1798862409",
+    "path": "Easy/1904_Second_Largest_Digit_in_a_String.java"
   }
 ]
